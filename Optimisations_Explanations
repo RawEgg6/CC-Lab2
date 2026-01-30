@@ -1,0 +1,19 @@
+Route: ‘/events’
+1. What was the bottleneck?
+For ‘/my-events’: Before returning the HTML template, the server was running a for loop for 3000000 times and updating a waste variable via incrementing and ‘%’.
+
+2. What change did you make?
+I removed the wasteful for loop.
+
+3. Why did the performance improve?
+Now the page didn’t have to run that loop and just serve the HTML page.
+
+Route: ‘/my-events’
+1. What was the bottleneck?
+For ‘/my-events’: Before returning the HTML template, the server was running a for loop for 1500000 times and incrementing a dummy variable.
+
+2. What change did you make?
+I removed the wasteful for loop.
+
+3. Why did the performance improve?
+Now the page didn’t have to run that loop and just serve the HTML page.
